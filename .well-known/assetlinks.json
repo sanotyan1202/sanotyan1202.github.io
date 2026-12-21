@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.sanotyan1202.elemon",
+      "sha256_cert_fingerprints": [
+        "01:0F:D1:79:94:D0:E4:82:51:88:BC:AE:F8:37:2D:35:E2:1B:AC:8B:F1:4D:EA:C5:C7:DD:00:AB:E2:E4:4C:85"
+      ]
+    }
+  }
+]
